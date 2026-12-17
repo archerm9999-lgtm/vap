@@ -1,0 +1,17 @@
+name: VapePlugin
+version: 1.1.0
+main: dev.vapes.VapePlugin
+api-version: "1.21"
+description: Candle "vapes" in assorted flavours. Right-click to hit.
+commands:
+  vape:
+    description: Give yourself a flavoured vape
+    usage: /vape <flavour|list|random|hits|cure|cancer>
+    aliases: [vapes]
+permissions:
+  vape.use:
+    description: Allows /vape and hitting vapes
+    default: true
+  vape.admin:
+    description: Allows /vape cure and /vape cancer
+    default: op
